@@ -1,0 +1,32 @@
+{
+  "links": [
+    {
+      "id": 1,
+      "platform": "INIT 6.0 Website",
+      "url": "https://init.nditc.net/",
+      "description": "INIT 6.0 is the annual national festival proudly organized by Notre Dame Information Technology Club. Click here to visit the official fest website",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/><path d=\"M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z\"/></svg>"
+    },
+    {
+      "id": 2,
+      "platform": "INIT 6.0 Facebook Event Page",
+      "url": "https://www.facebook.com/events/909717595014143",
+      "description": "Click Here to visit official event page of INIT 6.0",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"#000\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"/></svg>"
+    },
+    {
+      "id": 3,
+      "platform": "FTMPC 6.0 Website",
+      "url": "https://ftmpc.nditc.net/",
+      "description": "FTMPC 6.0 is the annual national Programming Contest organized by Notre Dame Information Technology Club. Click here to visit the official contest website",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/><path d=\"M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z\"/></svg>"
+    },
+    {
+      "id": 4,
+      "platform": "FTMPC 6.0 Facebook Event Page",
+      "url": "https://www.facebook.com/events/897758446217561",
+      "description": "Click Here to visit official event page of FTMPC 6.0",
+      "svg": "<svg viewBox=\"0 0 24 24\" fill=\"#000\"><path d=\"M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z\"/></svg>"
+    }
+  ]
+}
