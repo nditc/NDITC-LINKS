@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/nditcnet/links.nditc.net/
+    - /bin/cp -r * $DEPLOYPATH
